@@ -160,7 +160,7 @@ public class GerenciaBanco {
                 System.out.println();
             }
             System.out.println("Obrigado por utilizar o GerenciaBanco, " + conta.getNomeCompleto() + "!");
-            System.out.println("Ate logo!");
+            System.out.println("Temos o prazer de telo conosco. Ate logo e volte sempre!");
             }
     }
 }
